@@ -14,7 +14,7 @@ void main(){
       print("Out of range! Please enter number between 1 and 10 only.");
       continue;
     }
-    if()
+    // if()
 
     if(guessnum > secnum){
       print("Enter smaller number:");
